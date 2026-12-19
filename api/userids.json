@@ -15693,6 +15693,13 @@
       "first_seen": "2026-12-19T16:35:41.274Z",
       "last_updated": "2026-12-19T16:35:41.274Z",
       "testing": false
+    },
+    "11036618864": {
+      "username": "VORTEX_DEV07",
+      "displayname": "DeltaExec",
+      "first_seen": "2026-12-19T20:33:55.085Z",
+      "last_updated": "2026-12-19T20:33:55.085Z",
+      "testing": false
     }
   }
 }
